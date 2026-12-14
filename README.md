@@ -1,3 +1,7 @@
+# DEPRECATED / 停止维护
+
+## Use [Tunesync](https://github.com/listill/Tunesync) instead.
+
 # Apple Music → 网易云音乐
 
 把 Apple Music 的播放清单分享给网易云的朋友 · [English](README.en.md)
